@@ -1,0 +1,9 @@
+data/
+ml-env/
+saved_models/
+kaggle.json
+README.md
+zaloha_app.txt
+.DS_Store
+__pycache__/
+*.pyc
